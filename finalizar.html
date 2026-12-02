@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Finalizar compra - InFocus Fotografías</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="pagina-checkout">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header-checkout">
+    <div class="contenedor barra-nav">
+
+      <a href="index.html" class="enlace-logo">
+        <img src="./img/infocus2.png" alt="Logo"
+          class="logo-finalizar">
+      </a>
+
+      <nav>
+        <ul class="menu">
+          <li>
+            <a href="index.html">
+              <i class="fa-solid fa-house"></i> Inicio
+            </a>
+          </li>
+
+          <li>
+            <a href="finalizar.html" class="icono-carrito">
+              <i class="fa-solid fa-cart-shopping"></i> Carrito
+              <span id="contador-carrito" class="contador">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- ==================== MAIN ==================== -->
+  <main class="contenedor contenido-checkout">
+
+    <section class="introduccion-checkout">
+      <span class="subtitulo-checkout">
+        <i class="fa-solid fa-camera"></i> INFОCUS FOTOGRAFÍAS
+      </span>
+
+      <h2 class="titulo-seccion">Finalizar compra</h2>
+
+      <p>
+        Estás a un paso de llevarte tu fotografía favorita.
+        Revisá tu pedido y completá tus datos.
+      </p>
+    </section>
+
+    <div class="bloque-checkout">
+
+
+      <!-- COLUMNA 1: RESUMEN DEL CARRITO -->
+      <section class="resumen-carrito tarjeta-checkout">
+
+        <div class="encabezado-tarjeta">
+          <div class="icono-checkout">
+            <i class="fa-solid fa-basket-shopping"></i>
+          </div>
+
+          <div>
+            <h3>Tu carrito</h3>
+            <p>Revisá los productos seleccionados</p>
+          </div>
+        </div>
+
+        <div id="lista-carrito"></div>
+
+        <div class="separador-checkout"></div>
+
+        <div class="total">
+          <span>Total de tu compra</span>
+          <strong id="total-carrito">$0</strong>
+        </div>
+
+        <button
+          class="boton-secundario"
+          onclick="vaciarCarrito(); mostrarCarrito();">
+          <i class="fa-solid fa-trash"></i>
+          Vaciar carrito
+        </button>
+
+      </section>
+
+
+      <!-- COLUMNA 2: DATOS DEL COMPRADOR -->
+      <section class="formulario-compra tarjeta-checkout">
+
+        <div class="encabezado-tarjeta">
+          <div class="icono-checkout">
+            <i class="fa-solid fa-user"></i>
+          </div>
+
+          <div>
+            <h3>Tus datos</h3>
+            <p>Completá la información para continuar</p>
+          </div>
+        </div>
+
+        <div class="campo-checkout">
+          <label for="nombre">
+            <i class="fa-regular fa-user"></i> Nombre completo
+          </label>
+
+          <input
+            type="text"
+            id="nombre"
+            placeholder="Ej: Juan Pérez"
+            autocomplete="name">
+        </div>
+
+        <div class="campo-checkout">
+          <label for="email">
+            <i class="fa-regular fa-envelope"></i> Correo electrónico
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            placeholder="juan.perez@mail.com"
+            autocomplete="email">
+        </div>
+
+        <div class="aviso-checkout">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Tus datos serán utilizados únicamente para gestionar tu compra.</span>
+        </div>
+
+        <button class="boton boton-confirmar" onclick="finalizarCompra()">
+          <i class="fa-solid fa-check-circle"></i>
+          Confirmar compra
+        </button>
+
+        <p class="texto-seguridad">
+          <i class="fa-solid fa-lock"></i>
+          Compra segura
+        </p>
+
+      </section>
+
+    </div>
+
+    <div class="volver-tienda">
+      <a href="index.html">
+        <i class="fa-solid fa-arrow-left"></i>
+        Seguir viendo fotografías
+      </a>
+    </div>
+
+  </main>
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer-checkout">
+    <p class="copyright">
+      &copy; 2026 InFocus Fotografías. Todos los derechos reservados.
+    </p>
+  </footer>
+
+  
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/finalizar.js"></script>
+
+</body>
+</html>
